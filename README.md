@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Andrewlubanyana
-- 👀 I’m interested in Web development, web application and sofware development 
-- 🌱 I’m currently learning Python, HTML, CSS and JavaScript
-- 💞️ I’m looking to collaborate on web development and software development
+- 👀 I am working on my start-up called Medispot.co.za
+- 🌱 I am a self taught developer who's consistently growing and adapting to the changes in tech 
+
 
 
 <!---
