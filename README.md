@@ -1,5 +1,6 @@
 - 👋 Hi, I’m @Andrewlubanyana
-- 👀 I am working on my start-up called Medispot.co.za
+- 🌐 Portfolio: [andrewlubanyana.vercel.app](https://andrewlubanyana.vercel.app/)
+- 👀 I am building [Fundanow](https://fundanow.co.za), [MediSpot](https://www.medispot.co.za) and [Crispy Status](https://crispystatus.com)
 - 🌱 I am a self taught developer who's consistently growing and adapting to the changes in tech 
 
 
